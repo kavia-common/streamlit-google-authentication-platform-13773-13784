@@ -1,0 +1,4 @@
+{
+    "command": "pytest",
+    "working_directory": "/home/kavia/workspace/code-generation/streamlit-google-authentication-platform-13773-13784/user_auth_backend"
+}
